@@ -273,10 +273,12 @@ Issues
 
 Para submeter problemas e sugestões, o leitor deve enviar uma postagem na seção `Issues`:
 
-https://github.com/lfochamon/poliTeX/issues
+https://github.com/brunolnetto/TeXtual/issues
 
 
 Autor
 ======
 
-Chamon [luizchamon] [gmail]
+Luiz Chamon   : luizchamon@gmail.com
+Bruno Peixoto : brunolnetto@gmail.com
+
