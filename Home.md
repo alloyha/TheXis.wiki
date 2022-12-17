@@ -13,7 +13,7 @@ Sumário
 5. [Citações e referências](#citações-e-referências)
 6. [Dicas](#dicas)
 7. [Issues](#issues)
-8. [Autor](#autor)
+8. [Autores](#autores)
 
 Opções da classe
 ----------------
@@ -276,8 +276,8 @@ Para submeter problemas e sugestões, o leitor deve enviar uma postagem na seç�
 https://github.com/brunolnetto/TeXtual/issues
 
 
-Autor
-======
+Autores
+========
 
 Luiz Chamon   : luizchamon@gmail.com
 Bruno Peixoto : brunolnetto@gmail.com
